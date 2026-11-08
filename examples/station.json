@@ -1,0 +1,11 @@
+{
+  "station_id": "alpha",
+  "lat": 40.6892,
+  "lon": -74.0445,
+  "elevation_msl_m": 20.0,
+  "geoid_offset_m": -33.0,
+  "microphone": "Primo EM272 + USB interface",
+  "windscreen": "90 mm foam, ground-plane mount",
+  "spl_calibrated": false,
+  "ground_sources": "example: road 200 m N"
+}
